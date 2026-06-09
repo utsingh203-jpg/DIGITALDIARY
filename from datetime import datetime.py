@@ -63,7 +63,7 @@ class DigitalDiary:
         print("Entry not found.")
 
 # -------------------------
-# 🎮 Menu-driven interface
+#  Menu-driven interface
 # -------------------------
 def main():
     diary = DigitalDiary()
